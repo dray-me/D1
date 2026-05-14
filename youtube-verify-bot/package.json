@@ -1,0 +1,21 @@
+{
+  "name": "youtube-verify-bot",
+  "version": "1.0.0",
+  "description": "Modern Discord YouTube Verification Bot with OCR-based screenshot analysis",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy.js",
+    "setup": "npm install && node src/deploy.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "mongoose": "^8.1.1",
+    "tesseract.js": "^5.0.4",
+    "sharp": "^0.33.2",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
